@@ -1,0 +1,5 @@
+draw_circle(x,y,80,false)
+draw_set_circle_precision(4)
+draw_self()
+draw_set_font(fnt_game)
+draw_text(x-35,y+90,"CLICKS:"+string(global.clicks))

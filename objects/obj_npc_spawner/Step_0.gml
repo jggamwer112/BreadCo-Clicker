@@ -1,0 +1,1 @@
+n=instance_number(obj_npc)
